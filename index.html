@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" style="height: 100%">
+<head>
+    <meta charset="utf-8" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Antimatter Dimensions</title>
+    <base href="/" />
+<link rel="modulepreload" href="/Website-251f2dd3bfd39374.js" crossorigin="anonymous" integrity="sha384-LuoY8UPRJQ1bjxuemzgvgP5KfbfWham7e69nUezAu3UIX13fesudDf1towENJkCS"><link rel="preload" href="/Website-251f2dd3bfd39374_bg.wasm" crossorigin="anonymous" integrity="sha384-OsQVConGdAHCvq4CXdET7vEmb0meZmy6BPWqfqDda0Hl40Ejsv1qq6bllN9gqxDg" as="fetch" type="application/wasm"></head>
+<body style="height: 100%; margin: 0">
+
+<script type="module">
+import init, * as bindings from '/Website-251f2dd3bfd39374.js';
+const wasm = await init({ module_or_path: '/Website-251f2dd3bfd39374_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+</body>
+</html>
